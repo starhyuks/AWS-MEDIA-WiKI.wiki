@@ -1,13 +1,13 @@
 Welcome to the AWS-MEDIA-WiKI wiki!
 
-## - Live Streaming
-### - MediaLive
-### - MediaStore
-### - MediaPackage
-### - MediaTailor
-### - MediaConnect
-### - Kinesis Video Streams
-### - Interactive Video Service
+## [1] Live Streaming
+### [1.1] MediaLive
+### [1.2] MediaStore
+### [1.3] MediaPackage
+### [1.4] MediaTailor
+### [1.5] MediaConnect
+### [1.6] Kinesis Video Streams
+### [1.7] Interactive Video Service
 
-## - VOD Streaming
-### - MediaConvert
+## [2] VOD Streaming
+### [2.1] MediaConvert
